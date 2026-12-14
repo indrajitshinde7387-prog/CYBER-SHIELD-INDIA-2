@@ -1,0 +1,721 @@
+month,state,category,incidents,data_type
+2026-01,Maharashtra,Phishing,89,SYNTHETIC
+2026-01,Maharashtra,UPI / Payment Scam,22,SYNTHETIC
+2026-01,Maharashtra,Identity Misuse,11,SYNTHETIC
+2026-01,Maharashtra,Social Media Scam,43,SYNTHETIC
+2026-01,Maharashtra,Job / Investment Scam,39,SYNTHETIC
+2026-01,Karnataka,Phishing,36,SYNTHETIC
+2026-01,Karnataka,UPI / Payment Scam,25,SYNTHETIC
+2026-01,Karnataka,Identity Misuse,21,SYNTHETIC
+2026-01,Karnataka,Social Media Scam,94,SYNTHETIC
+2026-01,Karnataka,Job / Investment Scam,77,SYNTHETIC
+2026-01,Gujarat,Phishing,19,SYNTHETIC
+2026-01,Gujarat,UPI / Payment Scam,83,SYNTHETIC
+2026-01,Gujarat,Identity Misuse,62,SYNTHETIC
+2026-01,Gujarat,Social Media Scam,12,SYNTHETIC
+2026-01,Gujarat,Job / Investment Scam,11,SYNTHETIC
+2026-01,Delhi,Phishing,19,SYNTHETIC
+2026-01,Delhi,UPI / Payment Scam,35,SYNTHETIC
+2026-01,Delhi,Identity Misuse,37,SYNTHETIC
+2026-01,Delhi,Social Media Scam,72,SYNTHETIC
+2026-01,Delhi,Job / Investment Scam,85,SYNTHETIC
+2026-01,Tamil Nadu,Phishing,11,SYNTHETIC
+2026-01,Tamil Nadu,UPI / Payment Scam,79,SYNTHETIC
+2026-01,Tamil Nadu,Identity Misuse,33,SYNTHETIC
+2026-01,Tamil Nadu,Social Media Scam,91,SYNTHETIC
+2026-01,Tamil Nadu,Job / Investment Scam,77,SYNTHETIC
+2026-01,Uttar Pradesh,Phishing,61,SYNTHETIC
+2026-01,Uttar Pradesh,UPI / Payment Scam,36,SYNTHETIC
+2026-01,Uttar Pradesh,Identity Misuse,65,SYNTHETIC
+2026-01,Uttar Pradesh,Social Media Scam,83,SYNTHETIC
+2026-01,Uttar Pradesh,Job / Investment Scam,43,SYNTHETIC
+2026-01,Telangana,Phishing,8,SYNTHETIC
+2026-01,Telangana,UPI / Payment Scam,28,SYNTHETIC
+2026-01,Telangana,Identity Misuse,62,SYNTHETIC
+2026-01,Telangana,Social Media Scam,51,SYNTHETIC
+2026-01,Telangana,Job / Investment Scam,43,SYNTHETIC
+2026-01,Rajasthan,Phishing,27,SYNTHETIC
+2026-01,Rajasthan,UPI / Payment Scam,35,SYNTHETIC
+2026-01,Rajasthan,Identity Misuse,51,SYNTHETIC
+2026-01,Rajasthan,Social Media Scam,21,SYNTHETIC
+2026-01,Rajasthan,Job / Investment Scam,19,SYNTHETIC
+2026-01,West Bengal,Phishing,56,SYNTHETIC
+2026-01,West Bengal,UPI / Payment Scam,20,SYNTHETIC
+2026-01,West Bengal,Identity Misuse,53,SYNTHETIC
+2026-01,West Bengal,Social Media Scam,52,SYNTHETIC
+2026-01,West Bengal,Job / Investment Scam,85,SYNTHETIC
+2026-01,Kerala,Phishing,41,SYNTHETIC
+2026-01,Kerala,UPI / Payment Scam,13,SYNTHETIC
+2026-01,Kerala,Identity Misuse,66,SYNTHETIC
+2026-01,Kerala,Social Media Scam,76,SYNTHETIC
+2026-01,Kerala,Job / Investment Scam,23,SYNTHETIC
+2026-01,Madhya Pradesh,Phishing,56,SYNTHETIC
+2026-01,Madhya Pradesh,UPI / Payment Scam,18,SYNTHETIC
+2026-01,Madhya Pradesh,Identity Misuse,78,SYNTHETIC
+2026-01,Madhya Pradesh,Social Media Scam,45,SYNTHETIC
+2026-01,Madhya Pradesh,Job / Investment Scam,88,SYNTHETIC
+2026-01,Punjab,Phishing,87,SYNTHETIC
+2026-01,Punjab,UPI / Payment Scam,54,SYNTHETIC
+2026-01,Punjab,Identity Misuse,81,SYNTHETIC
+2026-01,Punjab,Social Media Scam,32,SYNTHETIC
+2026-01,Punjab,Job / Investment Scam,16,SYNTHETIC
+2026-02,Maharashtra,Phishing,13,SYNTHETIC
+2026-02,Maharashtra,UPI / Payment Scam,92,SYNTHETIC
+2026-02,Maharashtra,Identity Misuse,37,SYNTHETIC
+2026-02,Maharashtra,Social Media Scam,45,SYNTHETIC
+2026-02,Maharashtra,Job / Investment Scam,18,SYNTHETIC
+2026-02,Karnataka,Phishing,37,SYNTHETIC
+2026-02,Karnataka,UPI / Payment Scam,20,SYNTHETIC
+2026-02,Karnataka,Identity Misuse,56,SYNTHETIC
+2026-02,Karnataka,Social Media Scam,43,SYNTHETIC
+2026-02,Karnataka,Job / Investment Scam,66,SYNTHETIC
+2026-02,Gujarat,Phishing,89,SYNTHETIC
+2026-02,Gujarat,UPI / Payment Scam,54,SYNTHETIC
+2026-02,Gujarat,Identity Misuse,28,SYNTHETIC
+2026-02,Gujarat,Social Media Scam,55,SYNTHETIC
+2026-02,Gujarat,Job / Investment Scam,53,SYNTHETIC
+2026-02,Delhi,Phishing,34,SYNTHETIC
+2026-02,Delhi,UPI / Payment Scam,93,SYNTHETIC
+2026-02,Delhi,Identity Misuse,42,SYNTHETIC
+2026-02,Delhi,Social Media Scam,95,SYNTHETIC
+2026-02,Delhi,Job / Investment Scam,90,SYNTHETIC
+2026-02,Tamil Nadu,Phishing,17,SYNTHETIC
+2026-02,Tamil Nadu,UPI / Payment Scam,85,SYNTHETIC
+2026-02,Tamil Nadu,Identity Misuse,89,SYNTHETIC
+2026-02,Tamil Nadu,Social Media Scam,29,SYNTHETIC
+2026-02,Tamil Nadu,Job / Investment Scam,76,SYNTHETIC
+2026-02,Uttar Pradesh,Phishing,39,SYNTHETIC
+2026-02,Uttar Pradesh,UPI / Payment Scam,28,SYNTHETIC
+2026-02,Uttar Pradesh,Identity Misuse,67,SYNTHETIC
+2026-02,Uttar Pradesh,Social Media Scam,56,SYNTHETIC
+2026-02,Uttar Pradesh,Job / Investment Scam,42,SYNTHETIC
+2026-02,Telangana,Phishing,89,SYNTHETIC
+2026-02,Telangana,UPI / Payment Scam,79,SYNTHETIC
+2026-02,Telangana,Identity Misuse,36,SYNTHETIC
+2026-02,Telangana,Social Media Scam,95,SYNTHETIC
+2026-02,Telangana,Job / Investment Scam,49,SYNTHETIC
+2026-02,Rajasthan,Phishing,15,SYNTHETIC
+2026-02,Rajasthan,UPI / Payment Scam,37,SYNTHETIC
+2026-02,Rajasthan,Identity Misuse,12,SYNTHETIC
+2026-02,Rajasthan,Social Media Scam,48,SYNTHETIC
+2026-02,Rajasthan,Job / Investment Scam,59,SYNTHETIC
+2026-02,West Bengal,Phishing,42,SYNTHETIC
+2026-02,West Bengal,UPI / Payment Scam,16,SYNTHETIC
+2026-02,West Bengal,Identity Misuse,35,SYNTHETIC
+2026-02,West Bengal,Social Media Scam,80,SYNTHETIC
+2026-02,West Bengal,Job / Investment Scam,48,SYNTHETIC
+2026-02,Kerala,Phishing,35,SYNTHETIC
+2026-02,Kerala,UPI / Payment Scam,91,SYNTHETIC
+2026-02,Kerala,Identity Misuse,71,SYNTHETIC
+2026-02,Kerala,Social Media Scam,58,SYNTHETIC
+2026-02,Kerala,Job / Investment Scam,90,SYNTHETIC
+2026-02,Madhya Pradesh,Phishing,66,SYNTHETIC
+2026-02,Madhya Pradesh,UPI / Payment Scam,26,SYNTHETIC
+2026-02,Madhya Pradesh,Identity Misuse,41,SYNTHETIC
+2026-02,Madhya Pradesh,Social Media Scam,25,SYNTHETIC
+2026-02,Madhya Pradesh,Job / Investment Scam,39,SYNTHETIC
+2026-02,Punjab,Phishing,79,SYNTHETIC
+2026-02,Punjab,UPI / Payment Scam,76,SYNTHETIC
+2026-02,Punjab,Identity Misuse,41,SYNTHETIC
+2026-02,Punjab,Social Media Scam,82,SYNTHETIC
+2026-02,Punjab,Job / Investment Scam,62,SYNTHETIC
+2026-03,Maharashtra,Phishing,82,SYNTHETIC
+2026-03,Maharashtra,UPI / Payment Scam,59,SYNTHETIC
+2026-03,Maharashtra,Identity Misuse,54,SYNTHETIC
+2026-03,Maharashtra,Social Media Scam,36,SYNTHETIC
+2026-03,Maharashtra,Job / Investment Scam,25,SYNTHETIC
+2026-03,Karnataka,Phishing,73,SYNTHETIC
+2026-03,Karnataka,UPI / Payment Scam,71,SYNTHETIC
+2026-03,Karnataka,Identity Misuse,19,SYNTHETIC
+2026-03,Karnataka,Social Media Scam,14,SYNTHETIC
+2026-03,Karnataka,Job / Investment Scam,22,SYNTHETIC
+2026-03,Gujarat,Phishing,27,SYNTHETIC
+2026-03,Gujarat,UPI / Payment Scam,88,SYNTHETIC
+2026-03,Gujarat,Identity Misuse,28,SYNTHETIC
+2026-03,Gujarat,Social Media Scam,95,SYNTHETIC
+2026-03,Gujarat,Job / Investment Scam,62,SYNTHETIC
+2026-03,Delhi,Phishing,84,SYNTHETIC
+2026-03,Delhi,UPI / Payment Scam,16,SYNTHETIC
+2026-03,Delhi,Identity Misuse,57,SYNTHETIC
+2026-03,Delhi,Social Media Scam,56,SYNTHETIC
+2026-03,Delhi,Job / Investment Scam,84,SYNTHETIC
+2026-03,Tamil Nadu,Phishing,67,SYNTHETIC
+2026-03,Tamil Nadu,UPI / Payment Scam,75,SYNTHETIC
+2026-03,Tamil Nadu,Identity Misuse,40,SYNTHETIC
+2026-03,Tamil Nadu,Social Media Scam,78,SYNTHETIC
+2026-03,Tamil Nadu,Job / Investment Scam,9,SYNTHETIC
+2026-03,Uttar Pradesh,Phishing,95,SYNTHETIC
+2026-03,Uttar Pradesh,UPI / Payment Scam,22,SYNTHETIC
+2026-03,Uttar Pradesh,Identity Misuse,95,SYNTHETIC
+2026-03,Uttar Pradesh,Social Media Scam,76,SYNTHETIC
+2026-03,Uttar Pradesh,Job / Investment Scam,42,SYNTHETIC
+2026-03,Telangana,Phishing,90,SYNTHETIC
+2026-03,Telangana,UPI / Payment Scam,51,SYNTHETIC
+2026-03,Telangana,Identity Misuse,22,SYNTHETIC
+2026-03,Telangana,Social Media Scam,45,SYNTHETIC
+2026-03,Telangana,Job / Investment Scam,63,SYNTHETIC
+2026-03,Rajasthan,Phishing,28,SYNTHETIC
+2026-03,Rajasthan,UPI / Payment Scam,66,SYNTHETIC
+2026-03,Rajasthan,Identity Misuse,8,SYNTHETIC
+2026-03,Rajasthan,Social Media Scam,41,SYNTHETIC
+2026-03,Rajasthan,Job / Investment Scam,72,SYNTHETIC
+2026-03,West Bengal,Phishing,30,SYNTHETIC
+2026-03,West Bengal,UPI / Payment Scam,72,SYNTHETIC
+2026-03,West Bengal,Identity Misuse,21,SYNTHETIC
+2026-03,West Bengal,Social Media Scam,88,SYNTHETIC
+2026-03,West Bengal,Job / Investment Scam,46,SYNTHETIC
+2026-03,Kerala,Phishing,89,SYNTHETIC
+2026-03,Kerala,UPI / Payment Scam,72,SYNTHETIC
+2026-03,Kerala,Identity Misuse,85,SYNTHETIC
+2026-03,Kerala,Social Media Scam,33,SYNTHETIC
+2026-03,Kerala,Job / Investment Scam,27,SYNTHETIC
+2026-03,Madhya Pradesh,Phishing,55,SYNTHETIC
+2026-03,Madhya Pradesh,UPI / Payment Scam,28,SYNTHETIC
+2026-03,Madhya Pradesh,Identity Misuse,77,SYNTHETIC
+2026-03,Madhya Pradesh,Social Media Scam,75,SYNTHETIC
+2026-03,Madhya Pradesh,Job / Investment Scam,8,SYNTHETIC
+2026-03,Punjab,Phishing,84,SYNTHETIC
+2026-03,Punjab,UPI / Payment Scam,49,SYNTHETIC
+2026-03,Punjab,Identity Misuse,70,SYNTHETIC
+2026-03,Punjab,Social Media Scam,10,SYNTHETIC
+2026-03,Punjab,Job / Investment Scam,22,SYNTHETIC
+2026-04,Maharashtra,Phishing,54,SYNTHETIC
+2026-04,Maharashtra,UPI / Payment Scam,47,SYNTHETIC
+2026-04,Maharashtra,Identity Misuse,38,SYNTHETIC
+2026-04,Maharashtra,Social Media Scam,15,SYNTHETIC
+2026-04,Maharashtra,Job / Investment Scam,38,SYNTHETIC
+2026-04,Karnataka,Phishing,80,SYNTHETIC
+2026-04,Karnataka,UPI / Payment Scam,18,SYNTHETIC
+2026-04,Karnataka,Identity Misuse,18,SYNTHETIC
+2026-04,Karnataka,Social Media Scam,70,SYNTHETIC
+2026-04,Karnataka,Job / Investment Scam,16,SYNTHETIC
+2026-04,Gujarat,Phishing,76,SYNTHETIC
+2026-04,Gujarat,UPI / Payment Scam,24,SYNTHETIC
+2026-04,Gujarat,Identity Misuse,24,SYNTHETIC
+2026-04,Gujarat,Social Media Scam,92,SYNTHETIC
+2026-04,Gujarat,Job / Investment Scam,68,SYNTHETIC
+2026-04,Delhi,Phishing,78,SYNTHETIC
+2026-04,Delhi,UPI / Payment Scam,29,SYNTHETIC
+2026-04,Delhi,Identity Misuse,41,SYNTHETIC
+2026-04,Delhi,Social Media Scam,75,SYNTHETIC
+2026-04,Delhi,Job / Investment Scam,85,SYNTHETIC
+2026-04,Tamil Nadu,Phishing,62,SYNTHETIC
+2026-04,Tamil Nadu,UPI / Payment Scam,35,SYNTHETIC
+2026-04,Tamil Nadu,Identity Misuse,77,SYNTHETIC
+2026-04,Tamil Nadu,Social Media Scam,33,SYNTHETIC
+2026-04,Tamil Nadu,Job / Investment Scam,47,SYNTHETIC
+2026-04,Uttar Pradesh,Phishing,59,SYNTHETIC
+2026-04,Uttar Pradesh,UPI / Payment Scam,93,SYNTHETIC
+2026-04,Uttar Pradesh,Identity Misuse,91,SYNTHETIC
+2026-04,Uttar Pradesh,Social Media Scam,55,SYNTHETIC
+2026-04,Uttar Pradesh,Job / Investment Scam,64,SYNTHETIC
+2026-04,Telangana,Phishing,74,SYNTHETIC
+2026-04,Telangana,UPI / Payment Scam,65,SYNTHETIC
+2026-04,Telangana,Identity Misuse,23,SYNTHETIC
+2026-04,Telangana,Social Media Scam,39,SYNTHETIC
+2026-04,Telangana,Job / Investment Scam,36,SYNTHETIC
+2026-04,Rajasthan,Phishing,16,SYNTHETIC
+2026-04,Rajasthan,UPI / Payment Scam,51,SYNTHETIC
+2026-04,Rajasthan,Identity Misuse,10,SYNTHETIC
+2026-04,Rajasthan,Social Media Scam,83,SYNTHETIC
+2026-04,Rajasthan,Job / Investment Scam,78,SYNTHETIC
+2026-04,West Bengal,Phishing,37,SYNTHETIC
+2026-04,West Bengal,UPI / Payment Scam,83,SYNTHETIC
+2026-04,West Bengal,Identity Misuse,36,SYNTHETIC
+2026-04,West Bengal,Social Media Scam,8,SYNTHETIC
+2026-04,West Bengal,Job / Investment Scam,17,SYNTHETIC
+2026-04,Kerala,Phishing,88,SYNTHETIC
+2026-04,Kerala,UPI / Payment Scam,15,SYNTHETIC
+2026-04,Kerala,Identity Misuse,37,SYNTHETIC
+2026-04,Kerala,Social Media Scam,16,SYNTHETIC
+2026-04,Kerala,Job / Investment Scam,12,SYNTHETIC
+2026-04,Madhya Pradesh,Phishing,50,SYNTHETIC
+2026-04,Madhya Pradesh,UPI / Payment Scam,17,SYNTHETIC
+2026-04,Madhya Pradesh,Identity Misuse,73,SYNTHETIC
+2026-04,Madhya Pradesh,Social Media Scam,38,SYNTHETIC
+2026-04,Madhya Pradesh,Job / Investment Scam,43,SYNTHETIC
+2026-04,Punjab,Phishing,93,SYNTHETIC
+2026-04,Punjab,UPI / Payment Scam,70,SYNTHETIC
+2026-04,Punjab,Identity Misuse,35,SYNTHETIC
+2026-04,Punjab,Social Media Scam,77,SYNTHETIC
+2026-04,Punjab,Job / Investment Scam,24,SYNTHETIC
+2026-05,Maharashtra,Phishing,81,SYNTHETIC
+2026-05,Maharashtra,UPI / Payment Scam,81,SYNTHETIC
+2026-05,Maharashtra,Identity Misuse,68,SYNTHETIC
+2026-05,Maharashtra,Social Media Scam,39,SYNTHETIC
+2026-05,Maharashtra,Job / Investment Scam,68,SYNTHETIC
+2026-05,Karnataka,Phishing,60,SYNTHETIC
+2026-05,Karnataka,UPI / Payment Scam,32,SYNTHETIC
+2026-05,Karnataka,Identity Misuse,20,SYNTHETIC
+2026-05,Karnataka,Social Media Scam,20,SYNTHETIC
+2026-05,Karnataka,Job / Investment Scam,92,SYNTHETIC
+2026-05,Gujarat,Phishing,63,SYNTHETIC
+2026-05,Gujarat,UPI / Payment Scam,53,SYNTHETIC
+2026-05,Gujarat,Identity Misuse,62,SYNTHETIC
+2026-05,Gujarat,Social Media Scam,60,SYNTHETIC
+2026-05,Gujarat,Job / Investment Scam,67,SYNTHETIC
+2026-05,Delhi,Phishing,14,SYNTHETIC
+2026-05,Delhi,UPI / Payment Scam,94,SYNTHETIC
+2026-05,Delhi,Identity Misuse,91,SYNTHETIC
+2026-05,Delhi,Social Media Scam,90,SYNTHETIC
+2026-05,Delhi,Job / Investment Scam,20,SYNTHETIC
+2026-05,Tamil Nadu,Phishing,15,SYNTHETIC
+2026-05,Tamil Nadu,UPI / Payment Scam,59,SYNTHETIC
+2026-05,Tamil Nadu,Identity Misuse,51,SYNTHETIC
+2026-05,Tamil Nadu,Social Media Scam,21,SYNTHETIC
+2026-05,Tamil Nadu,Job / Investment Scam,39,SYNTHETIC
+2026-05,Uttar Pradesh,Phishing,32,SYNTHETIC
+2026-05,Uttar Pradesh,UPI / Payment Scam,32,SYNTHETIC
+2026-05,Uttar Pradesh,Identity Misuse,76,SYNTHETIC
+2026-05,Uttar Pradesh,Social Media Scam,65,SYNTHETIC
+2026-05,Uttar Pradesh,Job / Investment Scam,25,SYNTHETIC
+2026-05,Telangana,Phishing,62,SYNTHETIC
+2026-05,Telangana,UPI / Payment Scam,31,SYNTHETIC
+2026-05,Telangana,Identity Misuse,43,SYNTHETIC
+2026-05,Telangana,Social Media Scam,67,SYNTHETIC
+2026-05,Telangana,Job / Investment Scam,39,SYNTHETIC
+2026-05,Rajasthan,Phishing,17,SYNTHETIC
+2026-05,Rajasthan,UPI / Payment Scam,64,SYNTHETIC
+2026-05,Rajasthan,Identity Misuse,78,SYNTHETIC
+2026-05,Rajasthan,Social Media Scam,20,SYNTHETIC
+2026-05,Rajasthan,Job / Investment Scam,14,SYNTHETIC
+2026-05,West Bengal,Phishing,91,SYNTHETIC
+2026-05,West Bengal,UPI / Payment Scam,77,SYNTHETIC
+2026-05,West Bengal,Identity Misuse,9,SYNTHETIC
+2026-05,West Bengal,Social Media Scam,19,SYNTHETIC
+2026-05,West Bengal,Job / Investment Scam,38,SYNTHETIC
+2026-05,Kerala,Phishing,29,SYNTHETIC
+2026-05,Kerala,UPI / Payment Scam,60,SYNTHETIC
+2026-05,Kerala,Identity Misuse,70,SYNTHETIC
+2026-05,Kerala,Social Media Scam,69,SYNTHETIC
+2026-05,Kerala,Job / Investment Scam,35,SYNTHETIC
+2026-05,Madhya Pradesh,Phishing,59,SYNTHETIC
+2026-05,Madhya Pradesh,UPI / Payment Scam,15,SYNTHETIC
+2026-05,Madhya Pradesh,Identity Misuse,29,SYNTHETIC
+2026-05,Madhya Pradesh,Social Media Scam,56,SYNTHETIC
+2026-05,Madhya Pradesh,Job / Investment Scam,8,SYNTHETIC
+2026-05,Punjab,Phishing,57,SYNTHETIC
+2026-05,Punjab,UPI / Payment Scam,41,SYNTHETIC
+2026-05,Punjab,Identity Misuse,66,SYNTHETIC
+2026-05,Punjab,Social Media Scam,44,SYNTHETIC
+2026-05,Punjab,Job / Investment Scam,62,SYNTHETIC
+2026-06,Maharashtra,Phishing,79,SYNTHETIC
+2026-06,Maharashtra,UPI / Payment Scam,92,SYNTHETIC
+2026-06,Maharashtra,Identity Misuse,70,SYNTHETIC
+2026-06,Maharashtra,Social Media Scam,27,SYNTHETIC
+2026-06,Maharashtra,Job / Investment Scam,32,SYNTHETIC
+2026-06,Karnataka,Phishing,45,SYNTHETIC
+2026-06,Karnataka,UPI / Payment Scam,35,SYNTHETIC
+2026-06,Karnataka,Identity Misuse,15,SYNTHETIC
+2026-06,Karnataka,Social Media Scam,82,SYNTHETIC
+2026-06,Karnataka,Job / Investment Scam,77,SYNTHETIC
+2026-06,Gujarat,Phishing,15,SYNTHETIC
+2026-06,Gujarat,UPI / Payment Scam,48,SYNTHETIC
+2026-06,Gujarat,Identity Misuse,15,SYNTHETIC
+2026-06,Gujarat,Social Media Scam,14,SYNTHETIC
+2026-06,Gujarat,Job / Investment Scam,82,SYNTHETIC
+2026-06,Delhi,Phishing,69,SYNTHETIC
+2026-06,Delhi,UPI / Payment Scam,72,SYNTHETIC
+2026-06,Delhi,Identity Misuse,75,SYNTHETIC
+2026-06,Delhi,Social Media Scam,28,SYNTHETIC
+2026-06,Delhi,Job / Investment Scam,15,SYNTHETIC
+2026-06,Tamil Nadu,Phishing,73,SYNTHETIC
+2026-06,Tamil Nadu,UPI / Payment Scam,18,SYNTHETIC
+2026-06,Tamil Nadu,Identity Misuse,31,SYNTHETIC
+2026-06,Tamil Nadu,Social Media Scam,16,SYNTHETIC
+2026-06,Tamil Nadu,Job / Investment Scam,84,SYNTHETIC
+2026-06,Uttar Pradesh,Phishing,16,SYNTHETIC
+2026-06,Uttar Pradesh,UPI / Payment Scam,94,SYNTHETIC
+2026-06,Uttar Pradesh,Identity Misuse,38,SYNTHETIC
+2026-06,Uttar Pradesh,Social Media Scam,59,SYNTHETIC
+2026-06,Uttar Pradesh,Job / Investment Scam,23,SYNTHETIC
+2026-06,Telangana,Phishing,80,SYNTHETIC
+2026-06,Telangana,UPI / Payment Scam,39,SYNTHETIC
+2026-06,Telangana,Identity Misuse,82,SYNTHETIC
+2026-06,Telangana,Social Media Scam,84,SYNTHETIC
+2026-06,Telangana,Job / Investment Scam,13,SYNTHETIC
+2026-06,Rajasthan,Phishing,87,SYNTHETIC
+2026-06,Rajasthan,UPI / Payment Scam,18,SYNTHETIC
+2026-06,Rajasthan,Identity Misuse,61,SYNTHETIC
+2026-06,Rajasthan,Social Media Scam,92,SYNTHETIC
+2026-06,Rajasthan,Job / Investment Scam,82,SYNTHETIC
+2026-06,West Bengal,Phishing,80,SYNTHETIC
+2026-06,West Bengal,UPI / Payment Scam,74,SYNTHETIC
+2026-06,West Bengal,Identity Misuse,48,SYNTHETIC
+2026-06,West Bengal,Social Media Scam,41,SYNTHETIC
+2026-06,West Bengal,Job / Investment Scam,34,SYNTHETIC
+2026-06,Kerala,Phishing,93,SYNTHETIC
+2026-06,Kerala,UPI / Payment Scam,48,SYNTHETIC
+2026-06,Kerala,Identity Misuse,38,SYNTHETIC
+2026-06,Kerala,Social Media Scam,41,SYNTHETIC
+2026-06,Kerala,Job / Investment Scam,58,SYNTHETIC
+2026-06,Madhya Pradesh,Phishing,24,SYNTHETIC
+2026-06,Madhya Pradesh,UPI / Payment Scam,93,SYNTHETIC
+2026-06,Madhya Pradesh,Identity Misuse,90,SYNTHETIC
+2026-06,Madhya Pradesh,Social Media Scam,46,SYNTHETIC
+2026-06,Madhya Pradesh,Job / Investment Scam,66,SYNTHETIC
+2026-06,Punjab,Phishing,48,SYNTHETIC
+2026-06,Punjab,UPI / Payment Scam,17,SYNTHETIC
+2026-06,Punjab,Identity Misuse,9,SYNTHETIC
+2026-06,Punjab,Social Media Scam,66,SYNTHETIC
+2026-06,Punjab,Job / Investment Scam,87,SYNTHETIC
+2026-07,Maharashtra,Phishing,80,SYNTHETIC
+2026-07,Maharashtra,UPI / Payment Scam,20,SYNTHETIC
+2026-07,Maharashtra,Identity Misuse,17,SYNTHETIC
+2026-07,Maharashtra,Social Media Scam,76,SYNTHETIC
+2026-07,Maharashtra,Job / Investment Scam,35,SYNTHETIC
+2026-07,Karnataka,Phishing,72,SYNTHETIC
+2026-07,Karnataka,UPI / Payment Scam,41,SYNTHETIC
+2026-07,Karnataka,Identity Misuse,24,SYNTHETIC
+2026-07,Karnataka,Social Media Scam,52,SYNTHETIC
+2026-07,Karnataka,Job / Investment Scam,16,SYNTHETIC
+2026-07,Gujarat,Phishing,39,SYNTHETIC
+2026-07,Gujarat,UPI / Payment Scam,55,SYNTHETIC
+2026-07,Gujarat,Identity Misuse,44,SYNTHETIC
+2026-07,Gujarat,Social Media Scam,28,SYNTHETIC
+2026-07,Gujarat,Job / Investment Scam,64,SYNTHETIC
+2026-07,Delhi,Phishing,77,SYNTHETIC
+2026-07,Delhi,UPI / Payment Scam,46,SYNTHETIC
+2026-07,Delhi,Identity Misuse,86,SYNTHETIC
+2026-07,Delhi,Social Media Scam,91,SYNTHETIC
+2026-07,Delhi,Job / Investment Scam,75,SYNTHETIC
+2026-07,Tamil Nadu,Phishing,9,SYNTHETIC
+2026-07,Tamil Nadu,UPI / Payment Scam,93,SYNTHETIC
+2026-07,Tamil Nadu,Identity Misuse,78,SYNTHETIC
+2026-07,Tamil Nadu,Social Media Scam,46,SYNTHETIC
+2026-07,Tamil Nadu,Job / Investment Scam,92,SYNTHETIC
+2026-07,Uttar Pradesh,Phishing,21,SYNTHETIC
+2026-07,Uttar Pradesh,UPI / Payment Scam,25,SYNTHETIC
+2026-07,Uttar Pradesh,Identity Misuse,41,SYNTHETIC
+2026-07,Uttar Pradesh,Social Media Scam,22,SYNTHETIC
+2026-07,Uttar Pradesh,Job / Investment Scam,21,SYNTHETIC
+2026-07,Telangana,Phishing,78,SYNTHETIC
+2026-07,Telangana,UPI / Payment Scam,27,SYNTHETIC
+2026-07,Telangana,Identity Misuse,42,SYNTHETIC
+2026-07,Telangana,Social Media Scam,44,SYNTHETIC
+2026-07,Telangana,Job / Investment Scam,85,SYNTHETIC
+2026-07,Rajasthan,Phishing,34,SYNTHETIC
+2026-07,Rajasthan,UPI / Payment Scam,51,SYNTHETIC
+2026-07,Rajasthan,Identity Misuse,34,SYNTHETIC
+2026-07,Rajasthan,Social Media Scam,95,SYNTHETIC
+2026-07,Rajasthan,Job / Investment Scam,89,SYNTHETIC
+2026-07,West Bengal,Phishing,41,SYNTHETIC
+2026-07,West Bengal,UPI / Payment Scam,72,SYNTHETIC
+2026-07,West Bengal,Identity Misuse,70,SYNTHETIC
+2026-07,West Bengal,Social Media Scam,40,SYNTHETIC
+2026-07,West Bengal,Job / Investment Scam,14,SYNTHETIC
+2026-07,Kerala,Phishing,19,SYNTHETIC
+2026-07,Kerala,UPI / Payment Scam,89,SYNTHETIC
+2026-07,Kerala,Identity Misuse,62,SYNTHETIC
+2026-07,Kerala,Social Media Scam,43,SYNTHETIC
+2026-07,Kerala,Job / Investment Scam,13,SYNTHETIC
+2026-07,Madhya Pradesh,Phishing,8,SYNTHETIC
+2026-07,Madhya Pradesh,UPI / Payment Scam,50,SYNTHETIC
+2026-07,Madhya Pradesh,Identity Misuse,24,SYNTHETIC
+2026-07,Madhya Pradesh,Social Media Scam,89,SYNTHETIC
+2026-07,Madhya Pradesh,Job / Investment Scam,41,SYNTHETIC
+2026-07,Punjab,Phishing,28,SYNTHETIC
+2026-07,Punjab,UPI / Payment Scam,64,SYNTHETIC
+2026-07,Punjab,Identity Misuse,78,SYNTHETIC
+2026-07,Punjab,Social Media Scam,62,SYNTHETIC
+2026-07,Punjab,Job / Investment Scam,79,SYNTHETIC
+2026-08,Maharashtra,Phishing,9,SYNTHETIC
+2026-08,Maharashtra,UPI / Payment Scam,22,SYNTHETIC
+2026-08,Maharashtra,Identity Misuse,17,SYNTHETIC
+2026-08,Maharashtra,Social Media Scam,27,SYNTHETIC
+2026-08,Maharashtra,Job / Investment Scam,77,SYNTHETIC
+2026-08,Karnataka,Phishing,12,SYNTHETIC
+2026-08,Karnataka,UPI / Payment Scam,55,SYNTHETIC
+2026-08,Karnataka,Identity Misuse,82,SYNTHETIC
+2026-08,Karnataka,Social Media Scam,78,SYNTHETIC
+2026-08,Karnataka,Job / Investment Scam,26,SYNTHETIC
+2026-08,Gujarat,Phishing,63,SYNTHETIC
+2026-08,Gujarat,UPI / Payment Scam,24,SYNTHETIC
+2026-08,Gujarat,Identity Misuse,13,SYNTHETIC
+2026-08,Gujarat,Social Media Scam,47,SYNTHETIC
+2026-08,Gujarat,Job / Investment Scam,54,SYNTHETIC
+2026-08,Delhi,Phishing,13,SYNTHETIC
+2026-08,Delhi,UPI / Payment Scam,53,SYNTHETIC
+2026-08,Delhi,Identity Misuse,34,SYNTHETIC
+2026-08,Delhi,Social Media Scam,95,SYNTHETIC
+2026-08,Delhi,Job / Investment Scam,39,SYNTHETIC
+2026-08,Tamil Nadu,Phishing,93,SYNTHETIC
+2026-08,Tamil Nadu,UPI / Payment Scam,21,SYNTHETIC
+2026-08,Tamil Nadu,Identity Misuse,53,SYNTHETIC
+2026-08,Tamil Nadu,Social Media Scam,79,SYNTHETIC
+2026-08,Tamil Nadu,Job / Investment Scam,60,SYNTHETIC
+2026-08,Uttar Pradesh,Phishing,87,SYNTHETIC
+2026-08,Uttar Pradesh,UPI / Payment Scam,27,SYNTHETIC
+2026-08,Uttar Pradesh,Identity Misuse,38,SYNTHETIC
+2026-08,Uttar Pradesh,Social Media Scam,28,SYNTHETIC
+2026-08,Uttar Pradesh,Job / Investment Scam,30,SYNTHETIC
+2026-08,Telangana,Phishing,60,SYNTHETIC
+2026-08,Telangana,UPI / Payment Scam,11,SYNTHETIC
+2026-08,Telangana,Identity Misuse,30,SYNTHETIC
+2026-08,Telangana,Social Media Scam,50,SYNTHETIC
+2026-08,Telangana,Job / Investment Scam,60,SYNTHETIC
+2026-08,Rajasthan,Phishing,93,SYNTHETIC
+2026-08,Rajasthan,UPI / Payment Scam,39,SYNTHETIC
+2026-08,Rajasthan,Identity Misuse,42,SYNTHETIC
+2026-08,Rajasthan,Social Media Scam,28,SYNTHETIC
+2026-08,Rajasthan,Job / Investment Scam,21,SYNTHETIC
+2026-08,West Bengal,Phishing,56,SYNTHETIC
+2026-08,West Bengal,UPI / Payment Scam,12,SYNTHETIC
+2026-08,West Bengal,Identity Misuse,68,SYNTHETIC
+2026-08,West Bengal,Social Media Scam,36,SYNTHETIC
+2026-08,West Bengal,Job / Investment Scam,33,SYNTHETIC
+2026-08,Kerala,Phishing,66,SYNTHETIC
+2026-08,Kerala,UPI / Payment Scam,52,SYNTHETIC
+2026-08,Kerala,Identity Misuse,47,SYNTHETIC
+2026-08,Kerala,Social Media Scam,37,SYNTHETIC
+2026-08,Kerala,Job / Investment Scam,36,SYNTHETIC
+2026-08,Madhya Pradesh,Phishing,11,SYNTHETIC
+2026-08,Madhya Pradesh,UPI / Payment Scam,92,SYNTHETIC
+2026-08,Madhya Pradesh,Identity Misuse,32,SYNTHETIC
+2026-08,Madhya Pradesh,Social Media Scam,59,SYNTHETIC
+2026-08,Madhya Pradesh,Job / Investment Scam,50,SYNTHETIC
+2026-08,Punjab,Phishing,43,SYNTHETIC
+2026-08,Punjab,UPI / Payment Scam,16,SYNTHETIC
+2026-08,Punjab,Identity Misuse,43,SYNTHETIC
+2026-08,Punjab,Social Media Scam,52,SYNTHETIC
+2026-08,Punjab,Job / Investment Scam,90,SYNTHETIC
+2026-09,Maharashtra,Phishing,73,SYNTHETIC
+2026-09,Maharashtra,UPI / Payment Scam,59,SYNTHETIC
+2026-09,Maharashtra,Identity Misuse,94,SYNTHETIC
+2026-09,Maharashtra,Social Media Scam,76,SYNTHETIC
+2026-09,Maharashtra,Job / Investment Scam,50,SYNTHETIC
+2026-09,Karnataka,Phishing,11,SYNTHETIC
+2026-09,Karnataka,UPI / Payment Scam,22,SYNTHETIC
+2026-09,Karnataka,Identity Misuse,41,SYNTHETIC
+2026-09,Karnataka,Social Media Scam,30,SYNTHETIC
+2026-09,Karnataka,Job / Investment Scam,82,SYNTHETIC
+2026-09,Gujarat,Phishing,41,SYNTHETIC
+2026-09,Gujarat,UPI / Payment Scam,12,SYNTHETIC
+2026-09,Gujarat,Identity Misuse,21,SYNTHETIC
+2026-09,Gujarat,Social Media Scam,84,SYNTHETIC
+2026-09,Gujarat,Job / Investment Scam,63,SYNTHETIC
+2026-09,Delhi,Phishing,52,SYNTHETIC
+2026-09,Delhi,UPI / Payment Scam,48,SYNTHETIC
+2026-09,Delhi,Identity Misuse,63,SYNTHETIC
+2026-09,Delhi,Social Media Scam,85,SYNTHETIC
+2026-09,Delhi,Job / Investment Scam,73,SYNTHETIC
+2026-09,Tamil Nadu,Phishing,22,SYNTHETIC
+2026-09,Tamil Nadu,UPI / Payment Scam,57,SYNTHETIC
+2026-09,Tamil Nadu,Identity Misuse,81,SYNTHETIC
+2026-09,Tamil Nadu,Social Media Scam,32,SYNTHETIC
+2026-09,Tamil Nadu,Job / Investment Scam,40,SYNTHETIC
+2026-09,Uttar Pradesh,Phishing,13,SYNTHETIC
+2026-09,Uttar Pradesh,UPI / Payment Scam,63,SYNTHETIC
+2026-09,Uttar Pradesh,Identity Misuse,8,SYNTHETIC
+2026-09,Uttar Pradesh,Social Media Scam,74,SYNTHETIC
+2026-09,Uttar Pradesh,Job / Investment Scam,76,SYNTHETIC
+2026-09,Telangana,Phishing,95,SYNTHETIC
+2026-09,Telangana,UPI / Payment Scam,93,SYNTHETIC
+2026-09,Telangana,Identity Misuse,33,SYNTHETIC
+2026-09,Telangana,Social Media Scam,54,SYNTHETIC
+2026-09,Telangana,Job / Investment Scam,63,SYNTHETIC
+2026-09,Rajasthan,Phishing,16,SYNTHETIC
+2026-09,Rajasthan,UPI / Payment Scam,93,SYNTHETIC
+2026-09,Rajasthan,Identity Misuse,50,SYNTHETIC
+2026-09,Rajasthan,Social Media Scam,87,SYNTHETIC
+2026-09,Rajasthan,Job / Investment Scam,48,SYNTHETIC
+2026-09,West Bengal,Phishing,92,SYNTHETIC
+2026-09,West Bengal,UPI / Payment Scam,23,SYNTHETIC
+2026-09,West Bengal,Identity Misuse,46,SYNTHETIC
+2026-09,West Bengal,Social Media Scam,72,SYNTHETIC
+2026-09,West Bengal,Job / Investment Scam,47,SYNTHETIC
+2026-09,Kerala,Phishing,93,SYNTHETIC
+2026-09,Kerala,UPI / Payment Scam,60,SYNTHETIC
+2026-09,Kerala,Identity Misuse,49,SYNTHETIC
+2026-09,Kerala,Social Media Scam,59,SYNTHETIC
+2026-09,Kerala,Job / Investment Scam,45,SYNTHETIC
+2026-09,Madhya Pradesh,Phishing,78,SYNTHETIC
+2026-09,Madhya Pradesh,UPI / Payment Scam,24,SYNTHETIC
+2026-09,Madhya Pradesh,Identity Misuse,32,SYNTHETIC
+2026-09,Madhya Pradesh,Social Media Scam,61,SYNTHETIC
+2026-09,Madhya Pradesh,Job / Investment Scam,93,SYNTHETIC
+2026-09,Punjab,Phishing,56,SYNTHETIC
+2026-09,Punjab,UPI / Payment Scam,94,SYNTHETIC
+2026-09,Punjab,Identity Misuse,30,SYNTHETIC
+2026-09,Punjab,Social Media Scam,86,SYNTHETIC
+2026-09,Punjab,Job / Investment Scam,80,SYNTHETIC
+2026-10,Maharashtra,Phishing,46,SYNTHETIC
+2026-10,Maharashtra,UPI / Payment Scam,59,SYNTHETIC
+2026-10,Maharashtra,Identity Misuse,78,SYNTHETIC
+2026-10,Maharashtra,Social Media Scam,8,SYNTHETIC
+2026-10,Maharashtra,Job / Investment Scam,46,SYNTHETIC
+2026-10,Karnataka,Phishing,44,SYNTHETIC
+2026-10,Karnataka,UPI / Payment Scam,34,SYNTHETIC
+2026-10,Karnataka,Identity Misuse,63,SYNTHETIC
+2026-10,Karnataka,Social Media Scam,82,SYNTHETIC
+2026-10,Karnataka,Job / Investment Scam,85,SYNTHETIC
+2026-10,Gujarat,Phishing,91,SYNTHETIC
+2026-10,Gujarat,UPI / Payment Scam,49,SYNTHETIC
+2026-10,Gujarat,Identity Misuse,67,SYNTHETIC
+2026-10,Gujarat,Social Media Scam,64,SYNTHETIC
+2026-10,Gujarat,Job / Investment Scam,64,SYNTHETIC
+2026-10,Delhi,Phishing,94,SYNTHETIC
+2026-10,Delhi,UPI / Payment Scam,35,SYNTHETIC
+2026-10,Delhi,Identity Misuse,73,SYNTHETIC
+2026-10,Delhi,Social Media Scam,68,SYNTHETIC
+2026-10,Delhi,Job / Investment Scam,29,SYNTHETIC
+2026-10,Tamil Nadu,Phishing,92,SYNTHETIC
+2026-10,Tamil Nadu,UPI / Payment Scam,18,SYNTHETIC
+2026-10,Tamil Nadu,Identity Misuse,44,SYNTHETIC
+2026-10,Tamil Nadu,Social Media Scam,73,SYNTHETIC
+2026-10,Tamil Nadu,Job / Investment Scam,92,SYNTHETIC
+2026-10,Uttar Pradesh,Phishing,89,SYNTHETIC
+2026-10,Uttar Pradesh,UPI / Payment Scam,87,SYNTHETIC
+2026-10,Uttar Pradesh,Identity Misuse,50,SYNTHETIC
+2026-10,Uttar Pradesh,Social Media Scam,19,SYNTHETIC
+2026-10,Uttar Pradesh,Job / Investment Scam,38,SYNTHETIC
+2026-10,Telangana,Phishing,94,SYNTHETIC
+2026-10,Telangana,UPI / Payment Scam,47,SYNTHETIC
+2026-10,Telangana,Identity Misuse,36,SYNTHETIC
+2026-10,Telangana,Social Media Scam,33,SYNTHETIC
+2026-10,Telangana,Job / Investment Scam,26,SYNTHETIC
+2026-10,Rajasthan,Phishing,11,SYNTHETIC
+2026-10,Rajasthan,UPI / Payment Scam,13,SYNTHETIC
+2026-10,Rajasthan,Identity Misuse,39,SYNTHETIC
+2026-10,Rajasthan,Social Media Scam,68,SYNTHETIC
+2026-10,Rajasthan,Job / Investment Scam,86,SYNTHETIC
+2026-10,West Bengal,Phishing,17,SYNTHETIC
+2026-10,West Bengal,UPI / Payment Scam,66,SYNTHETIC
+2026-10,West Bengal,Identity Misuse,61,SYNTHETIC
+2026-10,West Bengal,Social Media Scam,88,SYNTHETIC
+2026-10,West Bengal,Job / Investment Scam,81,SYNTHETIC
+2026-10,Kerala,Phishing,32,SYNTHETIC
+2026-10,Kerala,UPI / Payment Scam,57,SYNTHETIC
+2026-10,Kerala,Identity Misuse,71,SYNTHETIC
+2026-10,Kerala,Social Media Scam,59,SYNTHETIC
+2026-10,Kerala,Job / Investment Scam,39,SYNTHETIC
+2026-10,Madhya Pradesh,Phishing,26,SYNTHETIC
+2026-10,Madhya Pradesh,UPI / Payment Scam,91,SYNTHETIC
+2026-10,Madhya Pradesh,Identity Misuse,8,SYNTHETIC
+2026-10,Madhya Pradesh,Social Media Scam,21,SYNTHETIC
+2026-10,Madhya Pradesh,Job / Investment Scam,62,SYNTHETIC
+2026-10,Punjab,Phishing,36,SYNTHETIC
+2026-10,Punjab,UPI / Payment Scam,30,SYNTHETIC
+2026-10,Punjab,Identity Misuse,74,SYNTHETIC
+2026-10,Punjab,Social Media Scam,67,SYNTHETIC
+2026-10,Punjab,Job / Investment Scam,14,SYNTHETIC
+2026-11,Maharashtra,Phishing,79,SYNTHETIC
+2026-11,Maharashtra,UPI / Payment Scam,39,SYNTHETIC
+2026-11,Maharashtra,Identity Misuse,23,SYNTHETIC
+2026-11,Maharashtra,Social Media Scam,66,SYNTHETIC
+2026-11,Maharashtra,Job / Investment Scam,25,SYNTHETIC
+2026-11,Karnataka,Phishing,67,SYNTHETIC
+2026-11,Karnataka,UPI / Payment Scam,93,SYNTHETIC
+2026-11,Karnataka,Identity Misuse,75,SYNTHETIC
+2026-11,Karnataka,Social Media Scam,79,SYNTHETIC
+2026-11,Karnataka,Job / Investment Scam,84,SYNTHETIC
+2026-11,Gujarat,Phishing,48,SYNTHETIC
+2026-11,Gujarat,UPI / Payment Scam,64,SYNTHETIC
+2026-11,Gujarat,Identity Misuse,86,SYNTHETIC
+2026-11,Gujarat,Social Media Scam,72,SYNTHETIC
+2026-11,Gujarat,Job / Investment Scam,62,SYNTHETIC
+2026-11,Delhi,Phishing,78,SYNTHETIC
+2026-11,Delhi,UPI / Payment Scam,65,SYNTHETIC
+2026-11,Delhi,Identity Misuse,28,SYNTHETIC
+2026-11,Delhi,Social Media Scam,68,SYNTHETIC
+2026-11,Delhi,Job / Investment Scam,65,SYNTHETIC
+2026-11,Tamil Nadu,Phishing,41,SYNTHETIC
+2026-11,Tamil Nadu,UPI / Payment Scam,39,SYNTHETIC
+2026-11,Tamil Nadu,Identity Misuse,89,SYNTHETIC
+2026-11,Tamil Nadu,Social Media Scam,43,SYNTHETIC
+2026-11,Tamil Nadu,Job / Investment Scam,74,SYNTHETIC
+2026-11,Uttar Pradesh,Phishing,70,SYNTHETIC
+2026-11,Uttar Pradesh,UPI / Payment Scam,88,SYNTHETIC
+2026-11,Uttar Pradesh,Identity Misuse,38,SYNTHETIC
+2026-11,Uttar Pradesh,Social Media Scam,43,SYNTHETIC
+2026-11,Uttar Pradesh,Job / Investment Scam,64,SYNTHETIC
+2026-11,Telangana,Phishing,17,SYNTHETIC
+2026-11,Telangana,UPI / Payment Scam,44,SYNTHETIC
+2026-11,Telangana,Identity Misuse,38,SYNTHETIC
+2026-11,Telangana,Social Media Scam,42,SYNTHETIC
+2026-11,Telangana,Job / Investment Scam,50,SYNTHETIC
+2026-11,Rajasthan,Phishing,48,SYNTHETIC
+2026-11,Rajasthan,UPI / Payment Scam,77,SYNTHETIC
+2026-11,Rajasthan,Identity Misuse,18,SYNTHETIC
+2026-11,Rajasthan,Social Media Scam,25,SYNTHETIC
+2026-11,Rajasthan,Job / Investment Scam,27,SYNTHETIC
+2026-11,West Bengal,Phishing,37,SYNTHETIC
+2026-11,West Bengal,UPI / Payment Scam,57,SYNTHETIC
+2026-11,West Bengal,Identity Misuse,27,SYNTHETIC
+2026-11,West Bengal,Social Media Scam,35,SYNTHETIC
+2026-11,West Bengal,Job / Investment Scam,16,SYNTHETIC
+2026-11,Kerala,Phishing,61,SYNTHETIC
+2026-11,Kerala,UPI / Payment Scam,60,SYNTHETIC
+2026-11,Kerala,Identity Misuse,50,SYNTHETIC
+2026-11,Kerala,Social Media Scam,77,SYNTHETIC
+2026-11,Kerala,Job / Investment Scam,67,SYNTHETIC
+2026-11,Madhya Pradesh,Phishing,61,SYNTHETIC
+2026-11,Madhya Pradesh,UPI / Payment Scam,15,SYNTHETIC
+2026-11,Madhya Pradesh,Identity Misuse,34,SYNTHETIC
+2026-11,Madhya Pradesh,Social Media Scam,61,SYNTHETIC
+2026-11,Madhya Pradesh,Job / Investment Scam,57,SYNTHETIC
+2026-11,Punjab,Phishing,82,SYNTHETIC
+2026-11,Punjab,UPI / Payment Scam,10,SYNTHETIC
+2026-11,Punjab,Identity Misuse,81,SYNTHETIC
+2026-11,Punjab,Social Media Scam,56,SYNTHETIC
+2026-11,Punjab,Job / Investment Scam,69,SYNTHETIC
+2026-12,Maharashtra,Phishing,8,SYNTHETIC
+2026-12,Maharashtra,UPI / Payment Scam,53,SYNTHETIC
+2026-12,Maharashtra,Identity Misuse,46,SYNTHETIC
+2026-12,Maharashtra,Social Media Scam,57,SYNTHETIC
+2026-12,Maharashtra,Job / Investment Scam,61,SYNTHETIC
+2026-12,Karnataka,Phishing,76,SYNTHETIC
+2026-12,Karnataka,UPI / Payment Scam,77,SYNTHETIC
+2026-12,Karnataka,Identity Misuse,85,SYNTHETIC
+2026-12,Karnataka,Social Media Scam,36,SYNTHETIC
+2026-12,Karnataka,Job / Investment Scam,70,SYNTHETIC
+2026-12,Gujarat,Phishing,36,SYNTHETIC
+2026-12,Gujarat,UPI / Payment Scam,42,SYNTHETIC
+2026-12,Gujarat,Identity Misuse,63,SYNTHETIC
+2026-12,Gujarat,Social Media Scam,70,SYNTHETIC
+2026-12,Gujarat,Job / Investment Scam,11,SYNTHETIC
+2026-12,Delhi,Phishing,57,SYNTHETIC
+2026-12,Delhi,UPI / Payment Scam,51,SYNTHETIC
+2026-12,Delhi,Identity Misuse,93,SYNTHETIC
+2026-12,Delhi,Social Media Scam,94,SYNTHETIC
+2026-12,Delhi,Job / Investment Scam,59,SYNTHETIC
+2026-12,Tamil Nadu,Phishing,29,SYNTHETIC
+2026-12,Tamil Nadu,UPI / Payment Scam,67,SYNTHETIC
+2026-12,Tamil Nadu,Identity Misuse,24,SYNTHETIC
+2026-12,Tamil Nadu,Social Media Scam,87,SYNTHETIC
+2026-12,Tamil Nadu,Job / Investment Scam,76,SYNTHETIC
+2026-12,Uttar Pradesh,Phishing,11,SYNTHETIC
+2026-12,Uttar Pradesh,UPI / Payment Scam,58,SYNTHETIC
+2026-12,Uttar Pradesh,Identity Misuse,83,SYNTHETIC
+2026-12,Uttar Pradesh,Social Media Scam,80,SYNTHETIC
+2026-12,Uttar Pradesh,Job / Investment Scam,92,SYNTHETIC
+2026-12,Telangana,Phishing,11,SYNTHETIC
+2026-12,Telangana,UPI / Payment Scam,18,SYNTHETIC
+2026-12,Telangana,Identity Misuse,90,SYNTHETIC
+2026-12,Telangana,Social Media Scam,62,SYNTHETIC
+2026-12,Telangana,Job / Investment Scam,25,SYNTHETIC
+2026-12,Rajasthan,Phishing,67,SYNTHETIC
+2026-12,Rajasthan,UPI / Payment Scam,31,SYNTHETIC
+2026-12,Rajasthan,Identity Misuse,14,SYNTHETIC
+2026-12,Rajasthan,Social Media Scam,41,SYNTHETIC
+2026-12,Rajasthan,Job / Investment Scam,56,SYNTHETIC
+2026-12,West Bengal,Phishing,49,SYNTHETIC
+2026-12,West Bengal,UPI / Payment Scam,35,SYNTHETIC
+2026-12,West Bengal,Identity Misuse,66,SYNTHETIC
+2026-12,West Bengal,Social Media Scam,49,SYNTHETIC
+2026-12,West Bengal,Job / Investment Scam,51,SYNTHETIC
+2026-12,Kerala,Phishing,56,SYNTHETIC
+2026-12,Kerala,UPI / Payment Scam,43,SYNTHETIC
+2026-12,Kerala,Identity Misuse,61,SYNTHETIC
+2026-12,Kerala,Social Media Scam,40,SYNTHETIC
+2026-12,Kerala,Job / Investment Scam,18,SYNTHETIC
+2026-12,Madhya Pradesh,Phishing,68,SYNTHETIC
+2026-12,Madhya Pradesh,UPI / Payment Scam,10,SYNTHETIC
+2026-12,Madhya Pradesh,Identity Misuse,77,SYNTHETIC
+2026-12,Madhya Pradesh,Social Media Scam,14,SYNTHETIC
+2026-12,Madhya Pradesh,Job / Investment Scam,52,SYNTHETIC
+2026-12,Punjab,Phishing,36,SYNTHETIC
+2026-12,Punjab,UPI / Payment Scam,91,SYNTHETIC
+2026-12,Punjab,Identity Misuse,16,SYNTHETIC
+2026-12,Punjab,Social Media Scam,91,SYNTHETIC
+2026-12,Punjab,Job / Investment Scam,13,SYNTHETIC
